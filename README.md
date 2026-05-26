@@ -24,7 +24,7 @@ O projeto permite criar, editar, excluir e filtrar tarefas, além de possuir dar
 
 # Projeto em deploy
 
-
+preview: https://task-app-weld-theta.vercel.app/
 
 ---
 
